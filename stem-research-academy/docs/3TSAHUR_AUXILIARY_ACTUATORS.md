@@ -2,7 +2,7 @@
 
 ### Two direct-GPIO servos with fixed, mirrored open and closed positions
 
-<img alt="Timing: pigpio" src="https://img.shields.io/badge/timing-pigpio-00979d?style=flat-square"> <img alt="Positions: 0 and 120 degrees" src="https://img.shields.io/badge/positions-0%C2%B0%20%2F%20120%C2%B0-f39c12?style=flat-square">
+<picture><img alt="Timing: pigpio" src="https://img.shields.io/badge/timing-pigpio-00979d?style=flat-square"></picture> <picture><img alt="Positions: 0 and 120 degrees" src="https://img.shields.io/badge/positions-0%C2%B0%20%2F%20120%C2%B0-f39c12?style=flat-square"></picture>
 
 [Project overview](../README.md) · [Wiring](WIRING.md) · [Setup](SETUP.md) · [Ramp code](../robot/3TSahur/ramp.py)
 

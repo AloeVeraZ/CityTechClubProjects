@@ -19,16 +19,12 @@
 <table>
   <tr>
     <td align="center" width="50%">
-      <a href="images/final-robot.jpg">
-        <img src="images/final-robot.jpg" alt="Completed 3TSahur mecanum robot" width="100%">
-      </a><br>
+      <picture><img src="images/final-robot.jpg" alt="Completed 3TSahur mecanum robot" width="100%"></picture><br>
       <strong>3TSahur Robot</strong>
       <p>The completed mecanum robot brings together the custom chassis, ramp, USB camera, and Raspberry Pi control system.</p>
     </td>
     <td align="center" width="50%">
-      <a href="images/group-photo-02.jpg">
-        <img src="images/group-photo-02.jpg" alt="STEM Research Academy team with the robot" width="100%">
-      </a><br>
+      <picture><img src="images/group-photo-02.jpg" alt="STEM Research Academy team with the robot" width="100%"></picture><br>
       <strong>The Team and Build</strong>
       <p>The team with the robot's enclosure open, showing the component placement and wiring behind the finished build.</p>
     </td>
@@ -113,16 +109,12 @@ This project connects the club's foundational work to more advanced automation. 
 <table>
   <tr>
     <td align="center" width="50%">
-      <a href="images/group-photo-01.png">
-        <img src="images/group-photo-01.png" alt="STEM Research Academy team presenting their robotics research" width="100%">
-      </a><br>
+      <picture><img src="images/group-photo-01.png" alt="STEM Research Academy team presenting their robotics research" width="100%"></picture><br>
       <strong>Research Presentation</strong>
       <p>The team presenting its robotics research with project posters, completion certificates, and the robot.</p>
     </td>
     <td align="center" width="50%">
-      <a href="images/final-robot.jpg">
-        <img src="images/final-robot.jpg" alt="Completed 3TSahur mecanum robot" width="100%">
-      </a><br>
+      <picture><img src="images/final-robot.jpg" alt="Completed 3TSahur mecanum robot" width="100%"></picture><br>
       <strong>Completed Robot</strong>
       <p>The completed 3TSahur robot, including its mecanum drivetrain, ramp, camera, and Raspberry Pi control system.</p>
     </td>

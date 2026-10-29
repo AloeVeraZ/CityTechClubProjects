@@ -15,15 +15,11 @@ OmniBot is a Raspberry Pi 4 robot built for the City Tech AI & Automation Club. 
 <table>
   <tr>
     <td align="center" width="50%">
-      <a href="images/Omni%20Bot%20CAD.png">
-        <img src="images/Omni%20Bot%20CAD.png" alt="CAD render of OmniBot" width="100%">
-      </a><br>
+      <picture><img src="images/Omni%20Bot%20CAD.png" alt="CAD render of OmniBot" width="100%"></picture><br>
       <strong>OmniBot CAD</strong>
     </td>
     <td align="center" width="50%">
-      <a href="images/omnibot-assembled.jpg">
-        <img src="images/omnibot-assembled.jpg" alt="Assembled OmniBot robot" width="100%">
-      </a><br>
+      <picture><img src="images/omnibot-assembled.jpg" alt="Assembled OmniBot robot" width="100%"></picture><br>
       <strong>Assembled OmniBot</strong>
     </td>
   </tr>
@@ -70,15 +66,11 @@ This is the furthest version of the complete CAD. Some purchased parts, includin
 <table>
   <tr>
     <td align="center" width="50%">
-      <a href="images/onboard-interface.jpg">
-        <img src="images/onboard-interface.jpg" alt="OmniBot interface displayed on the robot's onboard screen" width="100%">
-      </a><br>
+      <picture><img src="images/onboard-interface.jpg" alt="OmniBot interface displayed on the robot's onboard screen" width="100%"></picture><br>
       <strong>Onboard Screen</strong>
     </td>
     <td align="center" width="50%">
-      <a href="images/laptop-interface.jpg">
-        <img src="images/laptop-interface.jpg" alt="OmniBot control dashboard displayed on a laptop" width="100%">
-      </a><br>
+      <picture><img src="images/laptop-interface.jpg" alt="OmniBot control dashboard displayed on a laptop" width="100%"></picture><br>
       <strong>Laptop Dashboard</strong>
     </td>
   </tr>

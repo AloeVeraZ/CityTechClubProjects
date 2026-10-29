@@ -2,7 +2,7 @@
 
 ### Installation, first boot, and raised-wheel validation for the large robot
 
-<img alt="Platform: Raspberry Pi 4" src="https://img.shields.io/badge/platform-Raspberry%20Pi%204-C51A4A?style=flat-square&logo=raspberrypi&logoColor=white"> <img alt="Runtime: MotionModule" src="https://img.shields.io/badge/runtime-MotionModule-6f42c1?style=flat-square">
+<picture><img alt="Platform: Raspberry Pi 4" src="https://img.shields.io/badge/platform-Raspberry%20Pi%204-C51A4A?style=flat-square&logo=raspberrypi&logoColor=white"></picture> <picture><img alt="Runtime: MotionModule" src="https://img.shields.io/badge/runtime-MotionModule-6f42c1?style=flat-square"></picture>
 
 [Project overview](../README.md) · [Wiring](WIRING.md) · [Ramp actuators](3TSAHUR_AUXILIARY_ACTUATORS.md) · [Installer](../installer/)
 
